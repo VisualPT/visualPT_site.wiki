@@ -12,4 +12,5 @@ Upon capturing the patient's name, date of birth, and gait velocity, a PDF is ge
 
 No patient data is stored past the lifecycle of one (1) test. The therapists' email and password are the only data stored in the cloud.
 
-## Software issues/bugs should be submitted [here](https://github.com/charlieforward9/gaitr_site/issues/new)
+## Submit software issues/bugs  [here](https://github.com/charlieforward9/gaitr_site/issues/new?assignees=&labels=bug&template=bug_report.md&title=%5BBUG%5D)
+## Submit new feature requests [here](https://github.com/charlieforward9/gaitr_site/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=%5BFEATURE%5D)
