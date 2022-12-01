@@ -11,3 +11,5 @@ If using the video camera method, it is expected that therapists remain in one p
 Upon capturing the patient's name, date of birth, and gait velocity, a PDF is generated for the therapist to use as a resource with the patient, as a document for the medical record, and finally, as a receipt for billing. This PDF will be sent to the logged-in user's email, which is expected to be the therapist. 
 
 No patient data is stored past the lifecycle of one (1) test. The therapists' email and password are the only data stored in the cloud.
+
+## Software issues/bugs should be submitted [here](https://github.com/charlieforward9/gaitr_site/issues/new)
