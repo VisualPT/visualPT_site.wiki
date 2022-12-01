@@ -1,5 +1,3 @@
-# Gaitr Support Page
-
 Gaitr is currently a tool for physical therapists to capture their patients' gait velocity and automatically generate a PDF with the relevant metrics associated with the Gait Velocity analysis. 
 
 The Gait Velocity test consists of a timed 10-meter walk at a normal pace with 2 untimed meters at the beginning and end of the test for acceleration and deceleration.
